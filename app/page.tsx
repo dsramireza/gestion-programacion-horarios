@@ -15,6 +15,7 @@ export default async function Home() {
         <Link href="/" aria-current="page">Inicio</Link>
         {account.role === "administrator" || account.role === "director" ? <Link href="/asignaturas">Asignaturas</Link> : null}
         {account.role === "administrator" || account.role === "director" ? <Link href="/docentes">Docentes</Link> : null}
+        {account.role === "administrator" || account.role === "director" || account.role === "teacher" ? <Link href="/disponibilidad">Disponibilidad y habilitaciones</Link> : null}
         {account.role === "administrator" || account.role === "director" ? <Link href="/configuracion">Frecuencia y duración</Link> : null}
         {account.role === "administrator" || account.role === "director" ? <Link href="/grupos">Grupos y conteos</Link> : null}
         {account.role === "administrator" || account.role === "director" ? <Link href="/parametros">Parámetros del semestre</Link> : null}

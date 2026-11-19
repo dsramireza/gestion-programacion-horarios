@@ -1,0 +1,63 @@
+{
+  "semester": "2026-2",
+  "program": "Programa de Ingeniería de Sistemas",
+  "teachers": [
+    {
+      "institutional_id": "DEMO-DOC-001",
+      "full_name": "Docente Demo Software",
+      "email": "docente.demo.software@unbosque.edu.co",
+      "dedication": "tiempo_completo",
+      "academic_rank": "asistente",
+      "subjects": ["ISW2026-001", "EDD2026-002"],
+      "availability": [
+        {"day": 1, "start_minute": 420, "end_minute": 720},
+        {"day": 3, "start_minute": 420, "end_minute": 720},
+        {"day": 5, "start_minute": 420, "end_minute": 720}
+      ],
+      "restrictions": [{"day": 3, "start_minute": 540, "end_minute": 660, "reason": "Tutoría de demostración"}]
+    },
+    {
+      "institutional_id": "DEMO-DOC-002",
+      "full_name": "Docente Demo Datos",
+      "email": "docente.demo.datos@unbosque.edu.co",
+      "dedication": "tres_cuartos",
+      "academic_rank": "asociado",
+      "subjects": ["BDD2026-003", "EDD2026-002"],
+      "availability": [
+        {"day": 1, "start_minute": 780, "end_minute": 1140},
+        {"day": 2, "start_minute": 780, "end_minute": 1140},
+        {"day": 4, "start_minute": 780, "end_minute": 1140},
+        {"day": 5, "start_minute": 780, "end_minute": 1140}
+      ],
+      "restrictions": [{"day": 1, "start_minute": 900, "end_minute": 1020, "reason": "Reunión de demostración"}]
+    },
+    {
+      "institutional_id": "DEMO-DOC-003",
+      "full_name": "Docente Demo Infraestructura",
+      "email": "docente.demo.infraestructura@unbosque.edu.co",
+      "dedication": "medio_tiempo",
+      "academic_rank": "auxiliar",
+      "subjects": ["RED2026-004", "SIS2026-005", "ARC2026-006"],
+      "availability": [
+        {"day": 2, "start_minute": 960, "end_minute": 1320},
+        {"day": 4, "start_minute": 960, "end_minute": 1320},
+        {"day": 6, "start_minute": 420, "end_minute": 720}
+      ],
+      "restrictions": [{"day": 4, "start_minute": 1080, "end_minute": 1200, "reason": "Actividad de demostración"}]
+    },
+    {
+      "institutional_id": "DEMO-DOC-004",
+      "full_name": "Docente Demo Inteligencia Artificial",
+      "email": "docente.demo.ia@unbosque.edu.co",
+      "dedication": "cuarto_tiempo",
+      "academic_rank": "titular",
+      "subjects": ["IAR2026-007", "ARC2026-006"],
+      "availability": [
+        {"day": 1, "start_minute": 420, "end_minute": 720},
+        {"day": 3, "start_minute": 420, "end_minute": 720},
+        {"day": 5, "start_minute": 420, "end_minute": 720}
+      ],
+      "restrictions": [{"day": 5, "start_minute": 540, "end_minute": 660, "reason": "Tutoría de demostración"}]
+    }
+  ]
+}

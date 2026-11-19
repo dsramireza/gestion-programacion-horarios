@@ -34,3 +34,5 @@ La [continuidad de HU-06 a HU-13](docs/continuidad-hu06-hu13.md) recoge el estad
 Los [parámetros del semestre](docs/parametros-semestre.md) documentan fechas, franjas institucionales, límites versionados y datos pendientes de revisión al cambiarlos.
 
 La [gestión de docentes](docs/docentes.md) describe los datos de dedicación y escalafón, su historial y el contrato de revisiones para las HUs de programación.
+
+La [disponibilidad docente](docs/disponibilidad-docente.md) documenta rangos, restricciones, habilitaciones por semestre y vinculación de la cuenta del docente.

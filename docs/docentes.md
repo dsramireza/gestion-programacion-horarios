@@ -6,7 +6,7 @@ El listado busca por identificador, nombre o correo, y filtra por programa, dedi
 
 ## Datos
 
-No se carga ningún docente. Los nombres, identificadores, correos, dedicaciones y escalafones reales deben aprobarse por el responsable del proyecto antes de registrarse; mientras tanto la pantalla muestra un estado vacío. Los valores ficticios del mockup, como `maxHours`, no se incorporan.
+El responsable autorizó generar un catálogo demo el 18 de noviembre de 2026. Se cargaron cuatro registros identificados como Docente Demo en el programa de Ingeniería de Sistemas. Sus datos, dedicaciones y habilitaciones están en `supabase/demo/teacher-catalog.json` y se describen en [disponibilidad docente](disponibilidad-docente.md). Las cargas posteriores mantienen la aprobación del responsable.
 
 ## Modelo y validaciones
 
@@ -36,7 +36,7 @@ La edición envía la revisión que el usuario tenía abierta. Si otra persona g
 - Las nuevas asignaciones deben excluir docentes inactivos y conservar las existentes. La clave foránea con `ON DELETE RESTRICT` impide eliminar un docente referenciado.
 - Una sesión o publicación que necesite fijar los datos usados debe guardar `(teacher_id, revision_number)`, que es única en `teacher_revisions`. Así, una edición posterior no altera lo que muestra una versión publicada.
 - `dedication` es la entrada para los topes de carga de HU-11; la tabla de topes por dedicación sigue pendiente de aprobación.
-- La relación entre docente y cuenta de acceso con rol Docente no se define aquí; corresponde a HU-06 si el docente gestiona su propia disponibilidad.
+- HU-06 incorpora una vinculación administrativa entre el registro y una cuenta confirmada con rol Docente y correo coincidente para la edición propia de disponibilidad.
 
 ## Contrato HTTP
 
